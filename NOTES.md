@@ -1,0 +1,2 @@
+- Rework Youtube Page , "as of right now its statically working , but needs to be Dynamic"
+- Reworks Page layout , " add some images , articles and more detials if possible within the context"
